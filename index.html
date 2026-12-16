@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Ashwood Tribune — Катастрофа в Эшвуде</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Courier+Prime:wght@400;700&family=Special+Elite&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<style>
+  body {
+    background: #1f1c18;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.15'/%3E%3C/svg%3E");
+    color: #1a1a1a;
+  }
+  .paper {
+    background: #e8dfc8;
+    background-image:
+      radial-gradient(ellipse at 15% 10%, rgba(140,110,70,0.20) 0%, transparent 42%),
+      radial-gradient(ellipse at 85% 75%, rgba(120,90,55,0.24) 0%, transparent 45%),
+      radial-gradient(ellipse at 50% 50%, rgba(90,70,40,0.08) 0%, transparent 40%),
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='5'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.09'/%3E%3C/svg%3E");
+    box-shadow: 0 15px 50px rgba(0,0,0,0.75), inset 0 0 80px rgba(90,60,30,0.18);
+  }
+  .serif { font-family: 'Playfair Display', serif; }
+  .type { font-family: 'Courier Prime', monospace; }
+  .stamp { font-family: 'Special Elite', cursive; }
+  .blackletter { font-family: 'UnifrakturCook', 'Playfair Display', serif; }
+  .text-dim { color: #5a4a30; }
+  .text-bright { color: #0a0a0a; }
+  .hr-thin { border-top: 1px solid #1a1a1a; }
+  .hr-thick { border-top: 3px solid #1a1a1a; }
+  .hr-double { border-top: 5px double #1a1a1a; }
+  .column-2 { column-count: 2; column-gap: 1.6rem; column-rule: 1px solid #8a7a5a; }
+  .column-2 p { break-inside: avoid; }
+  @media (max-width: 640px) {
+    .column-2 { column-count: 1; }
+  }
+  .dateline { font-family: 'Courier Prime', monospace; }
+
+  .redacted-quote {
+    background: #0a0a0a;
+    color: #0a0a0a;
+    padding: 0.35rem 0.5rem;
+    cursor: text;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .redacted-quote::selection {
+    background: #e8dfc8;
+    color: #0a0a0a;
+  }
+  .redacted-quote *::selection {
+    background: #e8dfc8;
+    color: #0a0a0a;
+  }
+  .redacted-quote:hover {
+    background: #141414;
+  }
+</style>
+</head>
+<body>
+
+<div class="max-w-4xl mx-auto px-2 md:px-4 py-6 md:py-10">
+  <div class="paper p-5 md:p-10">
+
+    <!-- ШАПКА ГАЗЕТЫ -->
+    <header class="text-center mb-6">
+      <div class="dateline text-[10px] flex justify-between text-dim pb-2 tracking-wider">
+        <span>ОТДЕЛЕНИЕ ЭШВУД · ШТАТ ОГАЙО</span>
+        <span>ОСНОВАНА В 1887 г.</span>
+      </div>
+      <div class="hr-thick"></div>
+      <h1 class="blackletter text-4xl md:text-7xl text-bright leading-none py-3">The Ashwood Tribune</h1>
+      <div class="dateline text-[10px] tracking-[0.3em] text-dim">ЭШВУД ТРИБЬЮН</div>
+      <div class="hr-double mt-3"></div>
+    </header>
+
+    <!-- ЗАГОЛОВОК -->
+    <div class="text-center mb-5">
+      <div class="type text-[10px] tracking-[0.25em] text-dim mb-2">ЭКСТРЕННЫЙ ВЫПУСК</div>
+      <h2 class="serif font-black text-bright text-2xl md:text-4xl leading-tight uppercase">
+        КАТАСТРОФА В ЭШВУДЕ: ОБВАЛ ПОГРЁБ ДЕСЯТКИ РАБОЧИХ; ОЧЕВИДЦЫ ОБВИНЯЮТ АДМИНИСТРАЦИЮ В ПРЕСТУПНОЙ ЭКОНОМИИ
+      </h2>
+      <div class="hr-thin mt-4"></div>
+    </div>
+
+    <!-- ТЕКСТ В ДВЕ КОЛОНКИ -->
+    <article class="column-2 serif text-base md:text-lg leading-relaxed text-bright">
+
+      <p class="mb-3 text-justify">
+        <span class="type font-bold text-sm tracking-wider mr-1">ЭШВУД, О. —</span>
+        <span class="first-letter:font-black first-letter:text-5xl first-letter:mr-2 first-letter:float-left first-letter:leading-none">В</span>чера во второй половине дня на главном промышленном участке города произошло крупное обрушение. К месту трагедии стянуты усиленные наряды полиции, пожарные команды и кареты скорой помощи. По предварительным сведениям, под завалами остаются люди; точное число погибших и раненых к моменту сдачи номера в печать властями не разглашается.
+      </p>
+
+      <p class="mb-3 text-justify">
+        Официальная причина обвала до сих пор не названа. В конторе предприятия корреспонденту «Эшвуд Трибьюн» в комментариях отказали, сославшись на проведение внутреннего дознания и выставленное по периметру оцепление.
+      </p>
+
+      <p class="mb-3 text-justify">
+        По словам рабочих дневной смены, первыми прибывших на разбор завалов, на складе не оказалось крепёжного леса, а норма выработки была поднята. Репортёрам удалось переговорить с несколькими пострадавшими.
+      </p>
+
+      <p class="mb-4 redacted-quote italic">
+        «Своды держались на честном слове. Когда пошла порода, удерживать её было нечем».
+      </p>
+      <p class="mb-4 redacted-quote type text-xs md:text-sm">
+        — раненый рабочий.
+      </p>
+
+      <p class="mb-3 redacted-quote italic">
+        «Гнилые балки ставили по второму кругу. Новых материалов не выдавали».
+      </p>
+      <p class="mb-4 redacted-quote type text-xs md:text-sm">
+        — участник спасательной бригады, просивший не называть его имени.
+      </p>
+
+      <p class="mb-3 redacted-quote italic">
+        «Управляющий пригрозил расчётом каждому, кто заговорит с прессой. Молчать мы не станем».
+      </p>
+      <p class="mb-4 redacted-quote type text-xs md:text-sm">
+        — представитель рабочей артели.
+      </p>
+
+      <p class="mb-3 text-justify">
+        Редакция «Эшвуд Трибьюн» направила официальные запросы мэру города, окружному прокурору и инспектору по надзору за промышленной безопасностью.
+      </p>
+
+      <p class="mb-3 text-justify">
+        Мы требуем немедленного обнародования списков пострадавших и открытого судебного разбирательства с ревизией всех складских книг предприятия.
+      </p>
+
+    </article>
+
+    <div class="hr-double mt-8"></div>
+    <div class="dateline text-[10px] text-dim text-center py-3">
+      THE ASHWOOD TRIBUNE · ЭШВУД ТРИБЬЮН
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
